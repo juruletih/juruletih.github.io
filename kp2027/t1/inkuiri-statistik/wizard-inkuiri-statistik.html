@@ -442,14 +442,8 @@ document.getElementById('pdfBtn').onclick = async ()=>{
     doc.text(doc.splitTextToSize('Tafsiran: '+(document.getElementById('f5_tafsir').value||'(tiada)'), 180), 15, y); y+=16;
     doc.text(doc.splitTextToSize('Kesimpulan: '+(document.getElementById('f5_kesimpulan').value||'(tiada)'), 180), 15, y);
 
-    const blob = doc.output('blob');
-    const downloads = await claude.use('downloads');
-    if(downloads){
-      const result = await downloads.save({filename:'laporan-inkuiri-statistik.pdf', data: blob});
-      status.textContent = result.status==='saved' ? '✓ PDF berjaya disimpan!' : '✓ PDF dihantar.';
-    } else {
-      status.textContent = 'Fungsi muat turun tidak tersedia pada paparan ini.';
-    }
+    doc.save('laporan-inkuiri-statistik.pdf');
+    status.textContent = '✓ PDF berjaya dimuat turun!';
   }catch(e){
     status.textContent = 'Ralat menjana PDF: '+e.message;
   }

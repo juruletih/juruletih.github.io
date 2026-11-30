@@ -407,15 +407,10 @@ document.getElementById('exportBtn').onclick= async ()=>{
   const data = {};
   Object.keys(SP_NAMES).forEach(sp=> data[sp]=loadCustom(sp));
   const json = JSON.stringify(data, null, 2);
-  try{
-    const downloads = await claude.use('downloads');
-    if(downloads){
-      await downloads.save({filename:'soalan-model-bar.json', data: json});
-      return;
-    }
-  }catch(e){}
-  // fallback: show in a prompt-like box if downloads capability unavailable
-  alert('Fungsi muat turun tidak tersedia pada paparan ini. Salin teks berikut secara manual:\n\n'+json.slice(0,500)+'...');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([json], {type:'application/json'}));
+  a.download = 'soalan-model-bar.json';
+  document.body.appendChild(a); a.click(); a.remove();
 };
 
 document.getElementById('importBtnLabel').onclick=()=> document.getElementById('importFile').click();
