@@ -8,7 +8,8 @@ Disediakan oleh: JURULETIH
 4. **Google Forms:** skrip mengesan borang ditutup dan pautan 404. Ia tidak dapat mengesan borang yang dipindah akaun. Uji sampel sendiri.
 5. **Kemas kini** tarikh "Kemas kini" pada `index.html`.
 6. **Status KP2027:** semak semula bahan penataran (`kp2027/t1/penataran/`) terhadap arahan terkini BPK/PPD sebelum dikongsi.
-7. **Data murid:** pastikan tiada nama, No. KP atau markah yang boleh mengenal pasti murid dalam mana-mana fail.
+7. **Semakan bank latihan:** jalankan `python3 alat/semak-bank.py` dan beri `SEMAKAN-RAKAN-GURU.md` kepada seorang guru Matematik lain.
+8. **Data murid:** pastikan tiada nama, No. KP atau markah yang boleh mengenal pasti murid dalam mana-mana fail.
 
 ## Belum dibuat (perlu keputusan atau akaun anda)
 - Analitik penggunaan (contoh GoatCounter) dan borang maklum balas: perlu akaun dan persetujuan sekolah.

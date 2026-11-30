@@ -14,3 +14,4 @@ Bahan untuk guru: https://juruletih.github.io/guru/
 ## Penyelenggaraan
 - Semakan automatik: `python3 alat/semak-pautan.py` (tambah `--luar` untuk pautan luar). GitHub Actions menjalankannya setiap bulan.
 - Senarai kerja tahunan (tarikh RPT, pautan, status KP2027): lihat `KEMAS-KINI-TAHUNAN.md`.
+- Semakan bank latihan: `python3 alat/semak-bank.py`; senarai sampel untuk rakan guru dalam `SEMAKAN-RAKAN-GURU.md`.
