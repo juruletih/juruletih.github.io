@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ketaktentuan dan Data · Latih Tubi PISA Matematik</title><meta name="description" content="Serakan, persampelan dan kebarangkalian">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#F8FCFF;--card:#FFFFFF;--panel:#E9F4FD;--line:#DCEBF8;--ink:#1F2533;--muted:#5B6475;--navy:#3B5B8F;--sky:#8CC3EA;--peach:#F5B877;--sage:#9AA683;--warn:#FFF3E0}
+@media (prefers-color-scheme:dark){:root{--bg:#121722;--card:#1A2130;--panel:#1E2A3D;--line:#2A3850;--ink:#E8EDF5;--muted:#A3AEC2;--navy:#9DBBEA;--warn:#3A2E1A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Hanken Grotesk",-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:16px 16px 56px}
+nav.crumb{font-size:14px;margin-bottom:12px}
+a{color:var(--navy)}
+h1{margin:4px 0 4px;font-size:clamp(26px,6vw,38px);line-height:1.15;color:var(--navy);letter-spacing:-.01em}
+h2{margin:32px 0 10px;font-size:21px;color:var(--navy)}
+h3{margin:20px 0 6px;font-size:17px}
+.sub{color:var(--muted);margin:0 0 16px}
+.hero{background:var(--panel);border-radius:22px;padding:24px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+a.card{display:flex;flex-direction:column;gap:4px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none;min-height:96px}
+a.card:hover{border-color:var(--navy)}
+a.card b{font-size:17px;line-height:1.3}
+a.card span{font-size:14px;color:var(--muted)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.btn{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--navy);color:var(--bg);font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.btn.alt{background:var(--card);color:var(--navy);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px 12px;margin:10px 0}
+.note p{margin:8px 0}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--panel);color:var(--navy);margin-left:6px;white-space:nowrap}
+ol.lat{padding-left:22px}
+ol.lat li{margin:12px 0}
+details{margin-top:4px}
+summary{cursor:pointer;color:var(--navy);font-weight:600;min-height:32px;display:inline-block}
+.jaw{background:var(--panel);border-radius:10px;padding:8px 12px;margin-top:6px}
+.klist a.card{min-height:0}
+.warn{background:var(--warn);border-radius:12px;padding:10px 14px;font-size:15px}
+.mingguini{background:var(--card);border:2px solid var(--navy);border-radius:18px;padding:16px 18px;margin:18px 0}
+.mingguini h2{margin-top:0}
+.soon{color:var(--muted);font-style:italic}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+@media print{
+ body{background:#fff;color:#000;font-size:12pt}
+ nav.crumb,.row,.noprint,footer a{display:none!important}
+ .jaw{display:block}
+ details{display:block}
+ details>summary{display:none}
+ details:not([open])>*:not(summary){display:block}
+ .note{border:1px solid #999}
+ a{color:#000;text-decoration:none}
+}
+
+.bah{background:var(--panel);border-radius:18px;padding:4px 16px 14px;margin:18px 0}
+.bah>h2{margin-top:14px}.bah .no2{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--bg);font-size:15px;margin-right:8px}
+.lk{counter-reset:lk;list-style:none;padding:0;margin:8px 0}
+.lk li{counter-increment:lk;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px 8px 44px;margin:6px 0;position:relative}
+.lk li::before{content:counter(lk);position:absolute;left:12px;top:8px;font-weight:800;color:var(--navy)}
+.lk .kj{font-weight:700}.lk .sb{display:block;font-size:14px;color:var(--muted)}
+.lk li.ksg{border-style:dashed}.ksg .garis{display:block;border-bottom:1px dotted var(--muted);height:26px}
+.semak{font-size:14px;color:var(--muted)}
+.rk{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+.rk td,.rk th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;font-size:15px}
+.rk input{width:22px;height:22px}
+.rj{margin:8px 0 10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;overflow-x:auto}
+.rj svg{display:block;width:100%;height:auto;margin:0 auto}
+.rj .gr{stroke:var(--line);stroke-width:1}.rj .ax{stroke:var(--muted);stroke-width:1.6}
+.rj .ob{fill:var(--panel);stroke:var(--navy);stroke-width:2;stroke-linejoin:round}
+.rj .ob.f1{fill:var(--sky)}.rj .ob.f2{fill:var(--panel)}.rj .ob.f3{fill:var(--line)}
+.rj .im{fill:var(--peach);fill-opacity:.45;stroke:var(--ink);stroke-width:2;stroke-dasharray:6 4}
+.rj .sl{fill:none;stroke:#C0463A;stroke-width:2.4;stroke-dasharray:5 4}
+.rj .lk{fill:none;stroke:var(--navy);stroke-width:2;stroke-dasharray:7 5}
+.rj .lp{fill:none;stroke:var(--ink);stroke-width:2}
+.rj .dt{fill:var(--ink)}.rj .tx{fill:var(--ink);font-size:13px;font-family:inherit}.rj .tb{font-weight:700}.rj .kc{font-size:11px;fill:var(--muted)}
+@media print{.bah{background:none;border:1px solid #999}.ksg .garis{height:34px}.lk li.ksg details{display:none}body.tunjuk .lk li.ksg details{display:block}}
+
+.unit{background:var(--panel);border-radius:18px;padding:4px 16px 14px;margin:18px 0}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.it label{display:block;padding:8px 10px;border-radius:10px;min-height:44px;cursor:pointer}
+.it label.ok{outline:2px solid #3B7A3B}.it label.salah{outline:2px solid #C0463A}
+.spek{font-size:13px;color:var(--muted);margin:0 0 6px}
+.pn{border-top:1px solid var(--line);padding:6px 0}.pn label{display:inline-block;margin-right:12px}
+input.isi,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+input.isi{width:11em;min-height:44px}textarea{width:100%;min-height:84px}
+.mark{font-weight:700;margin-left:8px}
+.skor{display:inline-block;margin-left:8px;font-weight:700}
+@media print{.unit{background:none;border:1px solid #999}.jwb{display:none}body.tunjuk .jwb{display:block}textarea{height:90px}}
+</style></head><body><div class="wrap"><nav class="crumb"><a href="../">Utama</a> › <a href="./">Latih tubi PISA</a> › Ketaktentuan dan Data</nav><h1>Ketaktentuan dan Data</h1><p class="sub">Latih Tubi PISA Matematik · 3 unit, 9 item. Jawab semua dahulu, kemudian tekan Semak jawapan.</p><p class="warn">Latihan <b>gaya PISA</b> (Programme for International Student Assessment, anjuran OECD) untuk murid sekitar 15 tahun. Semua item dibina baharu oleh JURULETIH; ia <b>bukan</b> item PISA sebenar dan tidak disahkan oleh OECD. PISA sebenar dijawab di komputer. Nama, harga, kadar, data dan situasi ialah rekaan.</p><div class="row noprint"><a class="btn alt" href="#unit1">Unit 1</a><a class="btn alt" href="#unit2">Unit 2</a><a class="btn alt" href="#unit3">Unit 3</a></div><div class="row noprint"><button class="btn alt" onclick="document.body.classList.remove('tunjuk');window.print()">Cetak soalan</button><button class="btn alt" onclick="document.body.classList.add('tunjuk');document.querySelectorAll('details').forEach(function(d){d.open=true});window.print()">Cetak dengan jawapan</button></div><section class="unit" id="unit1"><h2>Unit 1: Dua Laluan Bas <span class="chip">Konteks Peribadi</span></h2><p>Masa perjalanan, dalam minit, bagi 6 perjalanan pada setiap laluan (data rekaan). Laluan A: 18, 19, 20, 20, 21, 22. Laluan B: 10, 12, 15, 25, 28, 30.</p><div class="it"><p class="spek">Min dan serakan · Menggunakan · Mudah</p><p><b>Item 1.</b> Hitung min masa perjalanan Laluan A, dalam minit.</p><div data-v="20" data-u="minit"><input class="isi" inputmode="decimal" aria-label="Jawapan item 1"> minit <span class="mark" aria-live="polite"></span></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">120 ÷ 6 = 20.</div></details></div></div><div class="it"><p class="spek">Min dan serakan · Menaakul · Sederhana</p><p><b>Item 2.</b> Tentukan Benar atau Palsu.</p><div class="pn">(i) Min masa bagi kedua-dua laluan adalah sama.<div data-a="0"><label><input type="radio" name="ketaktentuan-data_u1_2_0"> Benar</label><label><input type="radio" name="ketaktentuan-data_u1_2_0"> Palsu</label></div></div><div class="pn">(ii) Julat masa Laluan B lima kali julat Laluan A.<div data-a="0"><label><input type="radio" name="ketaktentuan-data_u1_2_1"> Benar</label><label><input type="radio" name="ketaktentuan-data_u1_2_1"> Palsu</label></div></div><div class="pn">(iii) Oleh sebab minnya sama, kedua-dua laluan sama boleh dijangka.<div data-a="1"><label><input type="radio" name="ketaktentuan-data_u1_2_2"> Benar</label><label><input type="radio" name="ketaktentuan-data_u1_2_2"> Palsu</label></div></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">(i) Benar. Kedua-duanya 20 minit.<br>(ii) Benar. A: 22 − 18 = 4. B: 30 − 10 = 20.<br>(iii) Palsu. Masa Laluan B jauh lebih berubah-ubah.</div></details></div></div><div class="it"><p class="spek">Min dan serakan · Mentafsir dan menilai · Sederhana</p><p><b>Item 3.</b> Aina mesti sampai dalam masa tidak lebih 22 minit. Berdasarkan data, laluan manakah lebih sesuai? Berikan justifikasi.</p><label><input type="radio" name="ketaktentuan-data_u1_3"> Laluan A</label><label><input type="radio" name="ketaktentuan-data_u1_3"> Laluan B</label><textarea aria-label="Penerangan item 3" placeholder="Terangkan jawapan anda (tunjukkan pengiraan)."></textarea><div class="jwb"><details><summary>Skema pengekodan (jawab dahulu)</summary><div class="jaw"><b>Kod 2:</b> Laluan A, dengan penerangan yang betul. Contoh: Semua 6 perjalanan A tidak melebihi 22 minit; B melebihi 22 minit sebanyak 3 daripada 6 kali.<br><b>Kod 1:</b> Laluan A tanpa penerangan, atau penerangan tidak lengkap/salah.<br><b>Kod 0:</b> jawapan lain. <div class="kod noprint">Kod saya: <label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u1_3" value="2"> 2</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u1_3" value="1"> 1</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u1_3" value="0"> 0</label></div></div></details></div></div></section><section class="unit" id="unit2"><h2>Unit 2: Tinjauan Masa Rehat <span class="chip">Konteks Masyarakat</span></h2><p>Pengawas bertanya 40 orang ahli sebuah kelab sukan yang sedang berehat di padang: “Patutkah masa rehat dipanjangkan?” Seramai 30 orang menjawab ya. Sekolah itu mempunyai 600 orang murid.</p><div class="it"><p class="spek">Persampelan dan perkadaran · Menggunakan · Mudah</p><p><b>Item 1.</b> Berapakah peratus responden yang bersetuju?</p><div data-a="1"><label><input type="radio" name="ketaktentuan-data_u2_1"> A. 33%</label><label><input type="radio" name="ketaktentuan-data_u2_1"> B. 75%</label><label><input type="radio" name="ketaktentuan-data_u2_1"> C. 30%</label><label><input type="radio" name="ketaktentuan-data_u2_1"> D. 70%</label></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">Jawapan: B. 75%<br>30/40 = 75%.</div></details></div></div><div class="it"><p class="spek">Persampelan dan perkadaran · Menaakul · Sukar</p><p><b>Item 2.</b> Pengawas menyimpulkan bahawa kira-kira 450 daripada 600 murid sekolah mahu masa rehat dipanjangkan. Adakah kesimpulan itu boleh dipercayai? Berikan sebab.</p><label><input type="radio" name="ketaktentuan-data_u2_2"> Boleh dipercayai</label><label><input type="radio" name="ketaktentuan-data_u2_2"> Tidak boleh dipercayai</label><textarea aria-label="Penerangan item 2" placeholder="Terangkan jawapan anda (tunjukkan pengiraan)."></textarea><div class="jwb"><details><summary>Skema pengekodan (jawab dahulu)</summary><div class="jaw"><b>Kod 2:</b> Tidak boleh dipercayai, dengan penerangan yang betul. Contoh: Sampel hanya diambil daripada ahli satu kelab yang sedang berehat di padang, bukan secara rawak daripada seluruh sekolah, jadi mungkin berat sebelah. (Kiraan 75% × 600 = 450 betul, tetapi sampelnya tidak mewakili.)<br><b>Kod 1:</b> Tidak boleh dipercayai tanpa penerangan, atau penerangan tidak lengkap/salah.<br><b>Kod 0:</b> jawapan lain. <div class="kod noprint">Kod saya: <label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u2_2" value="2"> 2</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u2_2" value="1"> 1</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u2_2" value="0"> 0</label></div></div></details></div></div><div class="it"><p class="spek">Persampelan dan perkadaran · Menaakul · Sederhana</p><p><b>Item 3.</b> Kaedah manakah paling mungkin memberi sampel yang mewakili seluruh sekolah?</p><div data-a="2"><label><input type="radio" name="ketaktentuan-data_u2_3"> A. Minta sesiapa yang berminat mengisi borang</label><label><input type="radio" name="ketaktentuan-data_u2_3"> B. Tanya 40 murid pertama yang tiba di kantin</label><label><input type="radio" name="ketaktentuan-data_u2_3"> C. Pilih nama secara rawak daripada setiap kelas</label><label><input type="radio" name="ketaktentuan-data_u2_3"> D. Tanya semua ahli sebuah kelab permainan</label></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">Jawapan: C. Pilih nama secara rawak daripada setiap kelas<br>Pemilihan rawak merentas kelas memberi peluang yang adil kepada murid.</div></details></div></div></section><section class="unit" id="unit3"><h2>Unit 3: Permainan Dua Dadu <span class="chip">Konteks Saintifik</span></h2><p>Dua dadu adil bernombor 1 hingga 6 dibaling serentak dan nombor yang diperoleh ditambah.</p><div class="it"><p class="spek">Kebarangkalian peristiwa bergabung · Menggunakan · Sederhana</p><p><b>Item 1.</b> Berapakah kebarangkalian jumlah dua dadu ialah 7?</p><div data-a="3"><label><input type="radio" name="ketaktentuan-data_u3_1"> A. 7/36</label><label><input type="radio" name="ketaktentuan-data_u3_1"> B. 1/12</label><label><input type="radio" name="ketaktentuan-data_u3_1"> C. 1/11</label><label><input type="radio" name="ketaktentuan-data_u3_1"> D. 1/6</label></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">Jawapan: D. 1/6<br>6 daripada 36 kesudahan.</div></details></div></div><div class="it"><p class="spek">Kebarangkalian peristiwa bergabung · Menaakul · Sederhana</p><p><b>Item 2.</b> Tentukan Benar atau Palsu.</p><div class="pn">(i) Jumlah 2 dan jumlah 7 mempunyai peluang yang sama.<div data-a="1"><label><input type="radio" name="ketaktentuan-data_u3_2_0"> Benar</label><label><input type="radio" name="ketaktentuan-data_u3_2_0"> Palsu</label></div></div><div class="pn">(ii) Peluang mendapat jumlah genap sama dengan peluang mendapat jumlah ganjil.<div data-a="0"><label><input type="radio" name="ketaktentuan-data_u3_2_1"> Benar</label><label><input type="radio" name="ketaktentuan-data_u3_2_1"> Palsu</label></div></div><div class="jwb"><details><summary>Penyelesaian</summary><div class="jaw">(i) Palsu. Jumlah 2 hanya 1 cara; jumlah 7 ada 6 cara.<br>(ii) Benar. 18 daripada 36 bagi setiap satu.</div></details></div></div><div class="it"><p class="spek">Kebarangkalian peristiwa bergabung · Menaakul · Sukar</p><p><b>Item 3.</b> Ali menang jika jumlah 8 atau lebih. Bala menang jika jumlah 6 atau kurang. Jika jumlah 7, balingan diulang. Adakah permainan ini adil? Terangkan.</p><label><input type="radio" name="ketaktentuan-data_u3_3"> Adil</label><label><input type="radio" name="ketaktentuan-data_u3_3"> Tidak adil</label><textarea aria-label="Penerangan item 3" placeholder="Terangkan jawapan anda (tunjukkan pengiraan)."></textarea><div class="jwb"><details><summary>Skema pengekodan (jawab dahulu)</summary><div class="jaw"><b>Kod 2:</b> Adil, dengan penerangan yang betul. Contoh: Jumlah ≥ 8: 15 cara. Jumlah ≤ 6: 15 cara. Peluang kedua-duanya sama.<br><b>Kod 1:</b> Adil tanpa penerangan, atau penerangan tidak lengkap/salah.<br><b>Kod 0:</b> jawapan lain. <div class="kod noprint">Kod saya: <label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u3_3" value="2"> 2</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u3_3" value="1"> 1</label><label style="display:inline-block"><input type="radio" name="kketaktentuan-data_u3_3" value="0"> 0</label></div></div></details></div></div></section><p><button class="btn noprint" id="cek">Semak jawapan</button> <span class="skor" id="skor" aria-live="polite"></span></p><h2>Bidang lain</h2><div class="row noprint"><a class="btn alt" href="kuantiti.html">Kuantiti</a><a class="btn alt" href="perubahan-perkaitan.html">Perubahan dan Perkaitan</a><a class="btn alt" href="ruang-bentuk.html">Ruang dan Bentuk</a></div><script>
+(function(){
+function num(s,u){s=String(s).trim().replace(/−/g,'-').replace(/^rm\s*/i,'').replace(/(\d)[ ,](?=\d{3}(?!\d))/g,'$1');
+ var m=s.match(/^(-?(?:\d+(?:\.\d+)?|\.\d+))(?:\s*\/\s*(\d+))?\s*(%?)\s*(?:[a-z°][a-z°\/ .²³]*[23]?)?$/i);if(!m)return NaN;
+ var v=m[1]/(m[2]||1);if(m[3]&&u!=='%')v=v/100;return v}
+window.num=num;
+document.getElementById('cek').onclick=function(){var t=0,b=0,st=0,sb=0;
+ document.querySelectorAll('[data-a]').forEach(function(q){t++;var a=+q.dataset.a;q.querySelectorAll('label').forEach(function(l,i){l.classList.remove('ok','salah');var r=l.querySelector('input');if(r.checked){l.classList.add(i==a?'ok':'salah');if(i==a)b++}})});
+ document.querySelectorAll('[data-v]').forEach(function(q){t++;var i=q.querySelector('input'),m=q.querySelector('.mark');var ok=Math.abs(num(i.value,q.dataset.u)-num(q.dataset.v,q.dataset.u))<1e-9;if(ok)b++;m.textContent=i.value?(ok?'✓ Betul':'✗ Cuba lagi'):''});
+ document.querySelectorAll('.kod').forEach(function(k){st+=2;var r=k.querySelector('input:checked');if(r)sb+=+r.value});
+ document.getElementById('skor').textContent='Objektif dan isian: '+b+' / '+t+' · Item terbuka (kod kendiri): '+sb+' / '+st}
+})();
+</script><footer>Disediakan oleh: JURULETIH · Kemas kini: 30.11.2026</footer></div></body></html>
