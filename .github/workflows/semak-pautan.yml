@@ -1,0 +1,16 @@
+name: Semak pautan dan tarikh
+on:
+  schedule:
+    - cron: "0 1 1 * *"   # sebulan sekali
+  workflow_dispatch:
+  pull_request:
+jobs:
+  semak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Semakan dalaman
+        run: python3 alat/semak-pautan.py
+      - name: Semakan pautan luar (hanya jadual/manual)
+        if: github.event_name != 'pull_request'
+        run: python3 alat/semak-pautan.py --luar

@@ -56,6 +56,6 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-si
  function pautan(r){return r.bab?'<a class="btn" href="mt5/bab0'+r.bab+'.html">Buka Bab '+r.bab+'</a>':''}
  if(cur){el.innerHTML='<p><b>'+cur.tajuk+'</b><br><span class="sub">Minggu '+cur.minggu+' · '+cur.rentang+'</span></p><p>'+cur.nota+'</p><div class="row">'+pautan(cur)+'</div>'}
  else if(nxt){el.innerHTML='<p>Tiada pembelajaran dijadualkan minggu ini.</p><p>Seterusnya: <b>'+nxt.tajuk+'</b> ('+nxt.rentang+').</p>'}
- else{el.innerHTML='<p>Jadual tahun ini telah tamat. Gunakan nota dan latihan untuk ulang kaji.</p>'}
+ else{var akhir=RPT.length?RPT[RPT.length-1].tamat:'';el.innerHTML='<p>Jadual mingguan dalam laman ini tamat pada '+akhir+' dan belum dikemas kini untuk sesi baharu. Semak RPT dan takwim sekolah anda.</p><p>Sementara itu, gunakan nota, slaid dan latihan di bawah untuk belajar atau ulang kaji.</p>'}
 })();
 </script><footer>Disediakan oleh: JURULETIH · Kemas kini: 13.11.2026</footer></div></body></html>

@@ -73,6 +73,8 @@ function render(){const m=document.getElementById('main');m.textContent='';
   const base='../t'+d.t+'/'+d.kod+'/';
   m.appendChild(el('h2','',d.nama+' Tingkatan '+d.t));
   if(d.catatan){const c=el('p','catat',d.catatan);m.appendChild(c)}
+  const akhir=d.baris.map(b=>b.z).filter(Boolean).sort().pop();
+  if(akhir&&akhir<iso){const w=el('p','catat','Amaran: tarikh dalam jadual ini tamat pada '+tkh(akhir,akhir)+' '+akhir.slice(0,4)+' dan belum dikemas kini untuk sesi baharu. Gunakan senarai bahan sahaja; semak RPT dan takwim sekolah anda untuk tarikh sebenar.');w.setAttribute('role','alert');w.style.fontWeight='700';m.appendChild(w)}
   const sub=el('p','sub');m.appendChild(sub);
   const bar=el('div','bar');const fill=el('i');bar.appendChild(fill);m.appendChild(bar);
   let all=0,done=0;const upd=()=>{fill.style.width=(all?100*done/all:0)+'%';sub.textContent=done+' daripada '+all+' bahan sudah ditanda'};
