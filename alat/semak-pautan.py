@@ -39,7 +39,10 @@ for dp, dn, fn in os.walk(ROOT):
                 continue
             if u.endswith("0") and "bab0" in u:  # dibina oleh JS (contoh t5/index.html)
                 continue
-            t = os.path.normpath(os.path.join(os.path.dirname(p), u.split("?")[0]))
+            if u.startswith("/"):
+                t = os.path.normpath(os.path.join(ROOT, u.lstrip("/").split("?")[0]))
+            else:
+                t = os.path.normpath(os.path.join(os.path.dirname(p), u.split("?")[0]))
             if not (os.path.exists(t) or os.path.exists(os.path.join(t, "index.html"))):
                 ralat.append(f"{rel}: pautan rosak -> {u}")
 

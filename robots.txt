@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juruletih.github.io/sitemap.xml

@@ -13,5 +13,6 @@ Disediakan oleh: JURULETIH
 ## Belum dibuat (perlu keputusan atau akaun anda)
 - Analitik penggunaan (contoh GoatCounter) dan borang maklum balas: perlu akaun dan persetujuan sekolah.
 - Penyatuan CSS 457 halaman dan buang PDF berganda: perubahan besar, patut dibuat ikut tingkatan dengan semakan visual.
-- Muat turun Google Fonts ke dalam repo: perlu akses rangkaian.
+- Satu halaman masih memuat Bricolage Grotesque/Figtree dari Google (semak `grep -rl fonts.googleapis`). Fon Hanken Grotesk dan Manrope sudah dihoskan sendiri dalam `fonts/`.
+- `sitemap.xml` dijana sekali; jana semula selepas tambah halaman besar.
 - Pengesahan urutan butang Casio fx-570EX: perlu kalkulator sebenar.
