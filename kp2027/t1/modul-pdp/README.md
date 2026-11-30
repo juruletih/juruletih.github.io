@@ -25,7 +25,7 @@ Fail `.md` ialah sumber teks yang mudah disunting; fail `.html` ialah versi papa
 
 - **Diselaraskan dengan Dokumen Kurikulum rasmi:** Dokumen Kurikulum Matematik Tingkatan 1, Kurikulum Persekolahan 2027 (Bahagian Pembangunan Kurikulum, Terbitan 2026, ISBN 978-967-420-830-1). Semua 54 kod SP dan pernyataannya kini mengikut dokumen itu, dan jadual Standard Prestasi (TP1 hingga TP4) bagi setiap tajuk diambil daripada dokumen yang sama.
 - Bab 5: enam pernyataan umum ketaksamaan (Nota SP 5.2.2) kini disenaraikan.
-- Bab 8: Dokumen Kurikulum tidak menetapkan bilangan fasa inkuiri statistik; kitaran 6 fasa ialah olahan manual penataran.
+- Bab 8: glosari Dokumen Kurikulum menyenaraikan enam langkah inkuiri statistik (soalan, rancang, kumpul dan urus, analisis, tafsiran dan kesimpulan, bentang); modul mengikut enam langkah itu.
 - Cadangan masa (minggu dan waktu) ialah cadangan RPT sekolah; Dokumen Kurikulum tidak menetapkan peruntukan waktu.
 - Pemetaan heuristik dalam lampiran ialah cadangan; guru boleh mengubahnya.
 - Semua data dalam soalan ialah data hipotetikal tanpa nama murid.

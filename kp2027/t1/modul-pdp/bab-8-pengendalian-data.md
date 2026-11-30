@@ -44,7 +44,7 @@ Bab ini paling sesuai diajar sebagai projek inkuiri: murid mengumpul data sebena
 
 | Strategi | Cara digunakan dalam Bab 8 | Sesuai untuk |
 | --- | --- | --- |
-| Inkuiri statistik | Kitaran 6 fasa manual penataran: soalan, rancang, kumpul dan urus, analisis, tafsir, bentang | Semua SP |
+| Inkuiri statistik | Enam langkah (glosari Dokumen Kurikulum): soalan, rancang, kumpul dan urus, analisis, tafsir, bentang | Semua SP |
 | Sisih kad | Soalan statistik/bukan statistik; data kategori/numerik | 8.1.1, 8.1.2 |
 | Alat digital | Google Sheets atau Google Forms untuk tinjauan dan graf | 8.1.1, 8.1.3 |
 | Perbandingan graf | Tiga graf bagi data sama; murid memilih dan mewajarkan | 8.1.3, 8.1.4 |
@@ -267,8 +267,8 @@ Bab ini paling sesuai diajar sebagai projek inkuiri: murid mengumpul data sebena
 
 - **Objektif:** melaksanakan kitaran inkuiri statistik penuh tentang cara dan keselamatan perjalanan murid ke sekolah (PKJR).
 - **Senario KBAT:** pihak sekolah ingin menambah baik keselamatan di pintu masuk. Kumpulan menulis soalan statistik, mengumpul data tanpa nama (soal selidik dan pemerhatian berpengawasan), membina jadual kekerapan dan sekurang-kurangnya dua jenis graf dengan justifikasi bertulis, dan membentangkan cadangan.
-- **Fasa (ikut 6 fasa Inkuiri Statistik dalam manual penataran):** (1) menjana soalan statistik; (2) merancang pengumpulan data (kaedah, sampel, etika); (3) mengumpul dan mengurus data (jadual kekerapan); (4) menganalisis data (graf dengan justifikasi); (5) mentafsir dan membuat kesimpulan; (6) membentang dapatan dan cadangan.
-- **Nota bilangan fasa:** Dokumen Kurikulum tidak menetapkan bilangan fasa. Ia menghuraikan proses inkuiri statistik: menjana soalan, mengumpul maklumat secara sistematik, mengelas data, memilih dan membina perwakilan data, menganalisis, mentafsir, membuat kesimpulan dan menyampaikan dapatan. Kitaran 6 fasa dalam modul ini ialah olahan manual penataran; kitaran 5 langkah dalam alat wizard juga selaras dengan proses yang sama.
+- **Fasa (ikut enam langkah inkuiri statistik dalam glosari Dokumen Kurikulum):** (1) menjana soalan statistik; (2) merancang pengumpulan data (kaedah, sampel, etika); (3) mengumpul dan mengurus data (jadual kekerapan); (4) menganalisis data (graf dengan justifikasi); (5) mentafsir dan membuat kesimpulan; (6) membentang dapatan dan cadangan.
+- **Nota langkah inkuiri:** Glosari Dokumen Kurikulum menyenaraikan enam langkah inkuiri statistik: menjana soalan statistik, merancang pengumpulan data, mengumpul dan mengurus data, menganalisis data, membuat tafsiran dan kesimpulan, serta membentangkan hasil dapatan. Kitaran dalam modul ini mengikut enam langkah itu; kitaran 5 langkah dalam alat wizard ialah ringkasan olahan.
 - **Kriteria penilaian:** jenis data dan jadual betul (TP1, TP2), graf dengan skala seragam dan justifikasi (TP3), keseluruhan projek dan cadangan berasas data (TP4).
 
 ## 9. Skema Jawapan Guru (cetak pada muka surat berasingan)
